@@ -1,0 +1,1 @@
+export const baseUrl ="https://crudone-be.onrender.com"
